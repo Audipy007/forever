@@ -126,7 +126,7 @@ z-index:9999;
 </section>
 
 <nav id="quick" class="quick" aria-label="Categorías"><button type="button" data-category="">Todos los productos Forever</button></nav>
-<section id="flyer-section" hidden style="margin:18px 0"><h2>Flyers Forever</h2><p>Tocá una imagen para ampliarla.</p><div id="flyers" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px"></div></section><div id="shop" class="shop">
+<div id="shop" class="shop">
 <aside class="sidebar" aria-labelledby="filters"><h2 id="filters">Filtrar productos</h2>
 <label>Categoría<select id="category"><option value="">Todas las categorías</option></select></label>
 <label>Marca<select id="brand"><option value="">Todas las marcas</option></select></label>
@@ -154,4 +154,4 @@ z-index:9999;
 <script defer src="catalogo-audi/productos-forever.js?v=1"></script>
 <script defer src="catalogo-audi/catalog.js?v=8"></script>
 
-<script>for(let i=1;i<=14;i++){const n=String(i).padStart(2,"0"),p="Forever_"+n+".webp";const a=document.createElement("a");a.href=p;a.target="_blank";a.rel="noopener";const im=document.createElement("img");im.src=p;im.alt="Flyer Forever "+n;im.loading="lazy";im.style.cssText="width:100%;height:auto;border-radius:12px";im.loading="eager";a.hidden=true;im.onload=()=>{a.hidden=false;document.getElementById("flyer-section").hidden=false;};a.append(im);document.getElementById("flyers").append(a);}</script></body></html>
+</body></html>
